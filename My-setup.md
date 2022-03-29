@@ -1,4 +1,4 @@
-# My Setup to perform this research
+# My setup for testing the phone.
 
 I have:
 

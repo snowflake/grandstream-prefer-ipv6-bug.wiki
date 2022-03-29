@@ -35,6 +35,8 @@ I captured the packets to and from the phone using such tools as
 
 [Details about the setup I use for testing](https://github.com/snowflake/grandstream-prefer-ipv6-bug/wiki/My-setup)
 
+[Details about the setup I use for testing](My-setup)
+
 
 
 

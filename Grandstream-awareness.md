@@ -4,14 +4,14 @@ They certainly are!
 
 There have been several postings in the [Community Forums](https://forums.grandstream.com) in past years.
 
-<hr/>
+---
 [Mix of IPv4 and Ipv6](https://forums.grandstream.com/t/mix-of-ipv4-and-ipv6/9811) November 2014
 
 Grandstream's response - file a ticket.
 
 User's response - No thanks, tickets go nowhere.
 
-<hr/>
+---
 [IPv6/Ipv4](https://forums.grandstream.com/t/ipv4-ipv6/13768) February 2016
 
 Users post:

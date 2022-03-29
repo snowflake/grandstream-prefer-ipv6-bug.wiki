@@ -31,6 +31,8 @@ This was annoying to say the least.
 I captured the packets to and from the phone using such tools as 
 [tcpdump](http://www.tcpdump.org/) and [Wireshark](https://www.wireshark.org/). I found that there were some interesting anomalies.
 
+[Grandstream's awareness of the problem](https://github.com/snowflake/grandstream-prefer-ipv6-bug/wiki/Grandstream-awareness)
+
 [Details about the setup I use for testing](https://github.com/snowflake/grandstream-prefer-ipv6-bug/wiki/My-setup)
 
 

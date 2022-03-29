@@ -1,4 +1,4 @@
-# Grandstream Prefer IPv6 Bug - Phone will not use an IPv4 SIP Account
+# Grandstream Prefer IPv6 Bug - Phone will not use an IPv4 only SIP Account
 
 Research to find out why my [Grandstream](https://www.grandstream.com)
 phone does not use an IPv4 SIP account when Prefer IPv6 is enabled.
@@ -31,9 +31,8 @@ This was annoying to say the least.
 I captured the packets to and from the phone using such tools as 
 [tcpdump](http://www.tcpdump.org/) and [Wireshark](https://www.wireshark.org/). I found that there were some interesting anomalies.
 
-[Grandstream's awareness of the problem](https://github.com/snowflake/grandstream-prefer-ipv6-bug/wiki/Grandstream-awareness)
+[Grandstream's awareness of the problem](Grandstream-awareness)
 
-[Details about the setup I use for testing](https://github.com/snowflake/grandstream-prefer-ipv6-bug/wiki/My-setup)
 
 [Details about the setup I use for testing](My-setup)
 

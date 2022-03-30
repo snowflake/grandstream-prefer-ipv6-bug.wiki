@@ -32,7 +32,7 @@ That behavior is from our current network implementation.
 Only IPv4 or IPv6 will be forced to used by the phone
 at a time depends on your internet protocol setting
 ```
-Grandstream is obviously using their definition of the word 'prefer',
+Grandstream is obviously using their definition of the word '[prefer](Prefer)',
 which differs from the one used by the rest of the English-speaking world.
 
 [Home](Home)

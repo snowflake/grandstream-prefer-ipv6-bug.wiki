@@ -1,3 +1,6 @@
+[Home](Home)
+
+
 # What does the word 'Prefer' mean?
 
 There are two definitions: one for the millions that speak English, and the
@@ -16,3 +19,5 @@ change.
 # The Grandstream definition of 'Prefer'
 
 > Choose one thing. Exclude all other possibilities for everymore.
+
+[Home](Home)

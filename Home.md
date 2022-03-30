@@ -36,6 +36,8 @@ I captured the packets to and from the phone using such tools as
 
 [Details about the setup I use for testing](My-setup)
 
+[Grandstream's definition of the word 'Prefer'](Prefer)
+
 
 
 

@@ -1,0 +1,17 @@
+# Log of interesting discoveries
+
+30/4/2022 19:00
+
+On the morning of 30-April, I set the phone to Prefer IPv4 and rebooted.
+
+Both accounts registered. However, in the evening I found
+that account 1 was no longer registered. I left it
+for 30 minutes and checked again. It was still unregistered.
+I checked the ITSP's status page on the web and no outages
+were listed.
+
+I set the phone to IPv4 Only and rebooted. Both accounts now registered.
+The following morning both accounts were still registered.
+
+Either the ITSP had an outage, or there is a bug in Prefer IPv4 mode which
+takes several hours to manifest. Unfortunately I have no packet logs for this.

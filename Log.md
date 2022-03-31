@@ -1,12 +1,12 @@
 # Log of interesting discoveries
 
-30/4/2022 19:00
+30/3/2022 19:00
 
 IPv6 tunnel disabled
 Account 1 IPv4 only
 Account 2 IPv4 + 1Pv6
 
-On the morning of 30-April, I set the phone to Prefer IPv4 and rebooted.
+On the morning of 30-March, I set the phone to Prefer IPv4 and rebooted.
 
 Both accounts registered. However, in the evening I found
 that account 1 was no longer registered. I left it
@@ -21,6 +21,6 @@ Either the ITSP had an outage, or there is a bug in Prefer IPv4 mode which
 takes several hours to manifest. Unfortunately I have no packet logs for this.
 
 ---
-31/4/2022 11:55
+31/3/2022 11:55
 
 Set the phone to Prefer IPv4 mode.

@@ -29,7 +29,7 @@ Set the phone to Prefer IPv4 mode.
 ---
 31/3/2022 20:00
 
-The phone showed no signs of either account unregistering since Prefer IPv4 mode was set at 11:15 today.
+The phone showed no signs of either account unregistering since Prefer IPv4 mode was set at 11:55 today.
 
 Started a packet capture with the phone in Prefer IPv4 mode.
 Left it running overnight.

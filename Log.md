@@ -40,3 +40,12 @@ Left it running overnight.
 The phone was still registered for both accounts.
 
 Checked the packet capture.  No sign of any lack of response from the SIP server.
+
+---
+3/4/2020 09:43
+
+No signs of any problems in the last 3 days.  I've set the phone
+to send log messages at the INFO level to my computer as well as capturing
+all the packets to and from the phone. This monitoring has probably made any
+bugs inactive.
+

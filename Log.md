@@ -42,10 +42,22 @@ The phone was still registered for both accounts.
 Checked the packet capture.  No sign of any lack of response from the SIP server.
 
 ---
-3/4/2020 09:43
+3/4/2022 09:43
 
 No signs of any problems in the last 3 days.  I've set the phone
 to send log messages at the INFO level to my computer as well as capturing
 all the packets to and from the phone. This monitoring has probably made any
 bugs inactive.
+
+---
+10/4/2022 12:54
+
+Phone is still in Prefer IPv4 mode.
+
+I noticed today that the phone was randomly showing
+both accounts were not registered.
+I pinged the phone and it did not respond. It recovered after 10 seconds.
+This could be a problem with DHCP.
+
+I set the phone to IPv4 Only mode.
 
